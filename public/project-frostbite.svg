@@ -1,0 +1,19 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="44" fill="url(#bg)"/>
+  <circle cx="1046" cy="666" r="138" fill="#38BDF8" fill-opacity="0.1"/>
+  <circle cx="174" cy="154" r="96" fill="#F9A8D4" fill-opacity="0.14"/>
+  <rect x="186" y="174" width="828" height="452" rx="34" fill="#091625" fill-opacity="0.84"/>
+  <rect x="246" y="234" width="250" height="332" rx="28" fill="#10233A"/>
+  <rect x="530" y="234" width="424" height="110" rx="26" fill="#0D1C2F"/>
+  <rect x="530" y="370" width="424" height="86" rx="26" fill="#0D1C2F"/>
+  <rect x="530" y="482" width="424" height="84" rx="26" fill="#0D1C2F"/>
+  <path d="M374 310C374 366 331 411 278 411C278 351 323 298 374 310Z" fill="#FBCFE8"/>
+  <path d="M340 302C340 368 391 422 454 422C454 352 401 295 340 302Z" fill="#FDE68A"/>
+  <text x="90" y="718" fill="#F8FBFF" font-family="Space Grotesk, sans-serif" font-size="72" font-weight="700">FrostBite Management</text>
+  <defs>
+    <linearGradient id="bg" x1="84" y1="56" x2="1120" y2="772" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101C33"/>
+      <stop offset="1" stop-color="#08111D"/>
+    </linearGradient>
+  </defs>
+</svg>

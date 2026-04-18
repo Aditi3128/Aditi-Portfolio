@@ -1,0 +1,18 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="44" fill="url(#bg)"/>
+  <circle cx="218" cy="156" r="112" fill="#22D3EE" fill-opacity="0.14"/>
+  <circle cx="990" cy="196" r="96" fill="#A78BFA" fill-opacity="0.12"/>
+  <rect x="176" y="166" width="848" height="472" rx="36" fill="#091524" fill-opacity="0.84"/>
+  <rect x="232" y="222" width="358" height="360" rx="28" fill="#0F2137"/>
+  <rect x="624" y="222" width="344" height="114" rx="24" fill="#0D1C2F"/>
+  <rect x="624" y="360" width="344" height="96" rx="24" fill="#0D1C2F"/>
+  <rect x="624" y="480" width="344" height="102" rx="24" fill="#0D1C2F"/>
+  <path d="M268 520L332 448L404 490L494 350L556 410" stroke="#6EE7F9" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="90" y="718" fill="#F8FBFF" font-family="Space Grotesk, sans-serif" font-size="72" font-weight="700">FilmyFunds Platform</text>
+  <defs>
+    <linearGradient id="bg" x1="122" y1="48" x2="1068" y2="778" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1A31"/>
+      <stop offset="1" stop-color="#08111E"/>
+    </linearGradient>
+  </defs>
+</svg>

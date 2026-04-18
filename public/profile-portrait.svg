@@ -1,0 +1,35 @@
+<svg width="720" height="900" viewBox="0 0 720 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="900" rx="48" fill="url(#bg)"/>
+  <circle cx="554" cy="156" r="96" fill="url(#orb)" fill-opacity="0.8"/>
+  <circle cx="166" cy="208" r="64" fill="#6EE7F9" fill-opacity="0.18"/>
+  <path d="M161 746C188 617 261 536 361 536C461 536 534 617 559 746H161Z" fill="url(#body)"/>
+  <rect x="231" y="278" width="258" height="286" rx="129" fill="url(#face)"/>
+  <path d="M233 333C233 223 311 146 398 146C490 146 537 221 536 321C491 298 448 291 390 291C332 291 279 309 233 333Z" fill="#081426"/>
+  <path d="M280 437C310 454 338 461 362 461C390 461 420 454 447 437" stroke="#9B5A43" stroke-width="12" stroke-linecap="round"/>
+  <path d="M305 392C318 381 333 376 349 376" stroke="#14253A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M415 392C428 381 443 376 459 376" stroke="#14253A" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="338" cy="403" r="10" fill="#0A1420"/>
+  <circle cx="438" cy="403" r="10" fill="#0A1420"/>
+  <path d="M357 468C375 478 399 478 418 468" stroke="#E58B7B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M274 284C274 227 322 181 381 181H395C454 181 502 227 502 284V326C465 303 427 296 391 296C351 296 313 307 274 326V284Z" fill="#09182A"/>
+  <text x="360" y="826" text-anchor="middle" fill="#F8FBFF" font-family="Space Grotesk, sans-serif" font-size="56" font-weight="700" letter-spacing="10">AG</text>
+  <defs>
+    <linearGradient id="bg" x1="86" y1="46" x2="633" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#12243F"/>
+      <stop offset="0.55" stop-color="#0A1426"/>
+      <stop offset="1" stop-color="#060A13"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(554 156) rotate(90) scale(96)">
+      <stop stop-color="#6EE7F9"/>
+      <stop offset="1" stop-color="#6EE7F9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="face" x1="360" y1="278" x2="360" y2="564" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0C2A3"/>
+      <stop offset="1" stop-color="#D99773"/>
+    </linearGradient>
+    <linearGradient id="body" x1="360" y1="536" x2="360" y2="746" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#113053"/>
+      <stop offset="1" stop-color="#0B182B"/>
+    </linearGradient>
+  </defs>
+</svg>
